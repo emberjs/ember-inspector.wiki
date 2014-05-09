@@ -9,7 +9,7 @@ Ember uses promises a lot and this tab will help you understand what is going on
 * https://github.com/kriskowal/q/blob/v1/design/README.js (Great for understanding the _why_ of promises)
 * http://emberjs.com/api/classes/Ember.RSVP.Promise.html (Ember promise implementation specifics)
 
-Understanding promises will make your time with Ember much more pleasant and is a prerequesite for understanding the information the inspector presents in this tab.
+Understanding promises will make your time with Ember much more pleasant.
 
 #### Labels
 
