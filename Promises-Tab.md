@@ -46,6 +46,7 @@ The _Promises_ tab has four columns:
 
 1. Label
     * The _label_ attached to this chunk of work by the developer.
+    * `Trace` is a clickable link that will dump a stack trace of ??? into the console
 2. State
     * The state that this promise is currently in. Values are one of `Pending`|`Fulfilled`|`Rejected`
         * `Pending` means that the callback for this promise has not run yet.
@@ -53,7 +54,9 @@ The _Promises_ tab has four columns:
         * `Rejected` means the promise rejected and the _error callback function was run.
 3. Fullfillment/Rejection value
     * The value that the callback that was run (which depends on the state) returned.
-        * If the state is `fulfilled` then this is the value of the _success_ callback whereas if the state is `Rejected` then this is the return value of the _error_ callback.
+        * If the state is `fulfilled` then this is the value of the _success_ callback
+        * Ff the state is `Rejected` then this is the return value of the _error_ callback.
+    * `$E` is a clickable link that will dump the value into the console for you to inspect
 4. Time to settle
     * How long did the callback take to complete.
 
