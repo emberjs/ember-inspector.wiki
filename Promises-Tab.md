@@ -29,9 +29,16 @@ var promise = new Ember.RSVP.Promise(function (resolve, reject) {
   );
 
 }, 'Downloading the important stuff from blah.com');
+
+var anotherPromise = promise.then(function (value) {
+  // ...
+},
+function (error) {
+  // ...
+}, "Validating the stuff we got from blah.com")
 ```
 
-Without the label there would be no nice way for the inspector to identify the chunk of work that the promise handler performed. Ember uses labels extensively in its internal promises and you should too.
+Without the labels there would be no nice way for the inspector to identify the chunk of work that the promise handler performed. Ember uses labels extensively in its internal promises and you should too.
 
 #### Understanding the UI
 
