@@ -38,7 +38,7 @@ function (error) {
 }, "Validating the stuff we got from blah.com")
 ```
 
-Without the labels there would be no nice way for the inspector to identify the chunk of work that the promise handler performed. Ember uses labels extensively in its internal promises and you should too.
+Without the labels there would be no nice way for the inspector to identify the chunk of work that the promise handler performed - these promises will have the `Then` label in the inspector. Ember uses labels extensively in its internal promises and you should too.
 
 #### Understanding the UI
 
