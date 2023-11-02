@@ -1,0 +1,1 @@
+can be installed via [chrome extension](https://chrome.google.com/webstore/detail/ember-inspector-nightly/ibdbkmdgflhglikhjdbogjjflkialpfi)
